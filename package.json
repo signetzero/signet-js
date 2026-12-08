@@ -3,6 +3,24 @@
   "version": "0.1.0",
   "description": "License checks and updates for apps sold through Signet: activate, verify offline, re-check, deactivate, update.",
   "license": "MIT",
+  "author": "Signet <dev@signetzero.com>",
+  "homepage": "https://signetzero.com/docs/sdks/javascript-sdk/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/signetzero/signet-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/signetzero/signet-js/issues"
+  },
+  "keywords": [
+    "license",
+    "licensing",
+    "license-key",
+    "software-licensing",
+    "electron",
+    "updates",
+    "ed25519"
+  ],
   "type": "module",
   "engines": {
     "node": ">=20"
