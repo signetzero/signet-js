@@ -13,10 +13,8 @@ every case in the kit's test vectors.
 
 ## Install
 
-The built files are in `dist/`, so it installs straight from GitHub:
-
 ```
-npm install github:signetzero/signet-js#v0.1.0
+npm install signet-license
 ```
 
 ## Quick start (Node CLI or Electron main process)
