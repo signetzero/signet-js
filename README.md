@@ -175,4 +175,7 @@ Hermes, expo-crypto and expo-secure-store) with this package installed from the 
 console hands out, the kit's vectors, then the end to end flow. GitHub Actions runs it on
 an Android emulator (`.github/workflows/expo-android.yml`).
 
-The package name follows the product name once it is chosen.
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
