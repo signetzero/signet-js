@@ -1,6 +1,6 @@
 # Signet JavaScript / TypeScript SDK
 
-Licensing for apps built on JavaScript: Node CLIs, Electron, Tauri, web apps.
+[Signet](https://signetzero.com/) licensing for apps built on JavaScript: Node CLIs, Electron, Tauri, web apps.
 Activate a key, check it offline on every use, re-check it in the background,
 free the seat, and find updates. No dependencies: tokens are verified with the
 Ed25519 support built into Node 20+, Electron, Deno, Bun and current browsers.
